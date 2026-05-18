@@ -1,0 +1,401 @@
+id,fecha,local,canal,producto_mencionado,rating,reclamo
+RC-0104,2026-05-11 07:05,Las Condes,Google Reviews,Jugo de naranja,2,Subieron los precios sin mejorar nada. $4200 por un Jugo de naranja simple.
+RC-0233,2026-04-22 21:43,Santiago Centro,Google Reviews,Espresso,3,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0088,2026-04-02 16:56,Santiago Centro,Instagram,Croissant,2,No hay opción económica. El Croissant más barato sale $5900.
+RC-0015,2026-04-15 08:21,Las Condes,WhatsApp,Americano,2,Me aburrí de esperar. 12 minutos y mi Americano todavía no salía. Me fui.
+RC-0038,2026-04-06 08:48,Ñuñoa,En tienda,Espresso,3,Llegué apurado y esperé 13 min. Solo pedí un Espresso. No vuelvo.
+RC-0315,2026-04-03 20:18,Las Condes,En tienda,Sandwich de pollo,1,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0184,2026-04-27 11:17,Las Condes,En tienda,Muffin de arándanos,4,Entré a las 9:31 y recién a las 10:43 me entregaron mi Muffin de arándanos. Pésimo.
+RC-0316,2026-04-22 12:57,Las Condes,WhatsApp,Mocha,3,Pedí mi Mocha con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0086,2026-04-22 07:07,Ñuñoa,En tienda,Cookie,3,La fila era interminable. 33 minutos para un simple Cookie.
+RC-0045,2026-04-25 12:42,Providencia,Instagram,Cookie,3,Había restos de comida en el piso. Se nota que no barren.
+RC-0110,2026-04-11 09:39,Ñuñoa,Instagram,Cookie,2,Pedí un Cookie para llevar y esperé 15 minutos. Más rápido lo hacía yo.
+RC-0207,2026-04-20 14:50,Santiago Centro,Google Reviews,Sandwich de pollo,2,La fila era interminable. 32 minutos para un simple Sandwich de pollo.
+RC-0366,2026-04-11 09:43,Ñuñoa,WhatsApp,Chai Latte,2,La fila era interminable. 24 minutos para un simple Chai Latte.
+RC-0242,2026-04-24 21:20,Providencia,En tienda,Chai Latte,1,Me aburrí de esperar. 23 minutos y mi Chai Latte todavía no salía. Me fui.
+RC-0077,2026-05-10 18:25,Ñuñoa,En tienda,Chai Latte,1,"El Chai Latte estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0297,2026-05-08 08:00,Santiago Centro,WhatsApp,Brownie,2,El personal estaba conversando entre ellos y nos ignoraron por 5 minutos.
+RC-0254,2026-04-01 10:42,Ñuñoa,Instagram,Brownie,3,La fila era interminable. 19 minutos para un simple Brownie.
+RC-0162,2026-05-06 11:14,Ñuñoa,En tienda,Sandwich de pollo,2,Mi Sandwich de pollo venía sin tapa y se derramó entero en el auto.
+RC-0295,2026-04-15 17:14,Las Condes,Google Reviews,Brownie,3,Subieron los precios sin mejorar nada. $3500 por un Brownie simple.
+RC-0334,2026-04-14 11:34,Ñuñoa,Google Reviews,Sandwich de pollo,2,29 minutos esperando un Sandwich de pollo. No hay personal suficiente.
+RC-0210,2026-04-26 12:07,Ñuñoa,Instagram,Cappuccino,1,Pagué por tamaño grande y me dieron el chico.
+RC-0141,2026-04-12 21:45,Santiago Centro,Google Reviews,Croissant,3,"El Croissant estaba demasiado dulce, imposible de tomar."
+RC-0215,2026-04-23 07:30,Las Condes,Instagram,Cookie,2,"El Cookie tenía un sabor raro, como si la leche estuviera cortada."
+RC-0388,2026-04-25 16:06,Las Condes,WhatsApp,Cappuccino,4,Pedí un cambio de Cappuccino porque estaba malo y me dijeron que no se podía.
+RC-0151,2026-04-16 20:57,Santiago Centro,Instagram,Americano,3,"El Americano estaba demasiado dulce, imposible de tomar."
+RC-0249,2026-04-24 09:16,Las Condes,En tienda,Americano,1,Los precios subieron de nuevo. El Americano costaba $2625 y ahora $3500.
+RC-0193,2026-04-09 18:34,Las Condes,En tienda,Croissant,1,Pagué por tamaño grande y me dieron el chico.
+RC-0290,2026-04-09 11:47,Las Condes,En tienda,Sandwich de pollo,3,Mi Sandwich de pollo venía sin tapa y se derramó entero en el auto.
+RC-0101,2026-04-04 11:38,Santiago Centro,Google Reviews,Croissant,2,Pedí un Croissant y estaba quemado. No es primera vez.
+RC-0359,2026-04-25 07:58,Ñuñoa,En tienda,Latte,2,Fui en la mañana y la espera fue de 34 minutos. Perdí el metro.
+RC-0051,2026-04-23 15:27,Providencia,Google Reviews,Espresso,2,Pedí Espresso descafeinado y me dieron con cafeína. No pude dormir.
+RC-0020,2026-04-04 09:24,Santiago Centro,Instagram,Tostado mixto,4,Soy cliente frecuente pero 26 minutos de espera es mucho. Revisen la dotación.
+RC-0131,2026-04-23 19:04,Providencia,WhatsApp,Sandwich de pollo,1,"Pedí Sandwich de pollo sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0257,2026-04-21 13:17,Ñuñoa,Google Reviews,Cheesecake,2,Soy cliente frecuente pero 15 minutos de espera es mucho. Revisen la dotación.
+RC-0019,2026-05-06 08:03,Santiago Centro,Instagram,Latte,1,El baño estaba asqueroso. Sin jabón y sin papel.
+RC-0371,2026-05-12 10:44,Santiago Centro,WhatsApp,Cappuccino,2,Pedí mi Cappuccino con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0167,2026-05-12 16:14,Providencia,En tienda,Muffin de arándanos,3,El baño estaba asqueroso. Sin jabón y sin papel.
+RC-0132,2026-05-14 14:44,Las Condes,Instagram,Latte,1,Me cobraron un Latte que nunca pedí.
+RC-0272,2026-04-15 17:37,Ñuñoa,Instagram,Cappuccino,3,Olor desagradable al entrar. Como a comida guardada.
+RC-0250,2026-05-01 12:24,Providencia,Google Reviews,Brownie,2,Muy caro para lo que ofrecen. $5500 por un Brownie es un robo.
+RC-0056,2026-05-01 14:33,Ñuñoa,WhatsApp,Sandwich de pollo,1,Fui en la mañana y la espera fue de 26 minutos. Perdí el metro.
+RC-0383,2026-04-26 17:47,Providencia,Google Reviews,Jugo de naranja,1,Me cobraron un Jugo de naranja que nunca pedí.
+RC-0081,2026-04-23 16:19,Santiago Centro,Instagram,Jugo de naranja,1,Pedí un cambio de Jugo de naranja porque estaba malo y me dijeron que no se podía.
+RC-0168,2026-05-02 09:59,Santiago Centro,En tienda,Muffin de arándanos,1,Olor desagradable al entrar. Como a comida guardada.
+RC-0219,2026-04-14 11:48,Las Condes,En tienda,Tostado mixto,2,Los precios subieron de nuevo. El Tostado mixto costaba $3150 y ahora $4200.
+RC-0287,2026-04-08 13:09,Santiago Centro,Instagram,Muffin de arándanos,3,"El Muffin de arándanos tenía un sabor raro, como si la leche estuviera cortada."
+RC-0291,2026-05-02 19:33,Santiago Centro,En tienda,Tostado mixto,2,Pagué por tamaño grande y me dieron el chico.
+RC-0301,2026-04-19 08:30,Las Condes,Instagram,Croissant,2,Pedí un Croissant y estaba quemado. No es primera vez.
+RC-0106,2026-05-03 08:22,Las Condes,WhatsApp,Jugo de naranja,3,Olvidaron mi Jugo de naranja en el pedido. Solo recibí la mitad.
+RC-0061,2026-05-06 19:26,Providencia,En tienda,Tostado mixto,1,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0108,2026-04-25 15:45,Las Condes,WhatsApp,Tostado mixto,1,"Me cobraron de más y cuando lo hice notar, la cajera puso los ojos en blanco."
+RC-0346,2026-05-05 07:41,Providencia,Google Reviews,Espresso,1,Olvidaron mi Espresso en el pedido. Solo recibí la mitad.
+RC-0397,2026-04-16 17:16,Las Condes,WhatsApp,Americano,4,Los precios subieron de nuevo. El Americano costaba $4125 y ahora $5500.
+RC-0299,2026-05-13 12:43,Santiago Centro,Google Reviews,Flat White,2,Me trajeron un Flat White con el vaso sucio. Asqueroso.
+RC-0365,2026-04-14 14:38,Providencia,En tienda,Americano,2,"Por $4200 que cobran por un Americano, esperaría mucho mejor calidad."
+RC-0280,2026-04-13 08:01,Santiago Centro,Instagram,Cookie,3,Mi Cookie tenía un pelo adentro. Muy desagradable.
+RC-0124,2026-05-09 09:55,Las Condes,WhatsApp,Brownie,1,El personal estaba conversando entre ellos y nos ignoraron por 5 minutos.
+RC-0173,2026-05-15 08:40,Ñuñoa,WhatsApp,Americano,2,Olvidaron mi Americano en el pedido. Solo recibí la mitad.
+RC-0336,2026-04-15 21:40,Santiago Centro,WhatsApp,Brownie,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0111,2026-04-20 18:21,Santiago Centro,WhatsApp,Cheesecake,3,"El Cheesecake tenía un sabor raro, como si la leche estuviera cortada."
+RC-0258,2026-04-08 15:22,Santiago Centro,Google Reviews,Jugo de naranja,3,Cobran $3900 por un Jugo de naranja y ni siquiera tiene buen sabor.
+RC-0384,2026-05-02 18:12,Las Condes,Google Reviews,Americano,2,Pedí un cambio de Americano porque estaba malo y me dijeron que no se podía.
+RC-0259,2026-04-14 20:54,Providencia,Google Reviews,Brownie,3,Compré un Brownie y estaba duro como piedra. Claramente del día anterior.
+RC-0332,2026-04-23 15:30,Providencia,En tienda,Croissant,2,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0021,2026-04-10 10:18,Santiago Centro,Google Reviews,Sandwich de pollo,2,Mi Sandwich de pollo estaba frío. Pésima calidad.
+RC-0044,2026-05-07 13:30,Providencia,Instagram,Chai Latte,2,Soy cliente frecuente pero 25 minutos de espera es mucho. Revisen la dotación.
+RC-0197,2026-04-26 09:36,Ñuñoa,Google Reviews,Croissant,2,Demasiada espera. Pedí un Croissant y me lo entregaron después de 32 minutos.
+RC-0175,2026-05-07 08:03,Providencia,En tienda,Cheesecake,2,Pedí dos Cheesecake y me dieron uno solo. Tuve que reclamar.
+RC-0230,2026-04-10 18:20,Las Condes,En tienda,Jugo de naranja,2,Subieron los precios sin mejorar nada. $4900 por un Jugo de naranja simple.
+RC-0326,2026-04-09 20:45,Santiago Centro,Instagram,Cheesecake,1,Olor desagradable al entrar. Como a comida guardada.
+RC-0172,2026-04-17 17:23,Providencia,Google Reviews,Jugo de naranja,3,Pedí mi Jugo de naranja con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0055,2026-05-15 14:41,Las Condes,Instagram,Latte,2,Muy caro para lo que ofrecen. $4500 por un Latte es un robo.
+RC-0059,2026-05-11 20:48,Las Condes,En tienda,Flat White,3,Olvidaron mi Flat White en el pedido. Solo recibí la mitad.
+RC-0155,2026-05-06 09:48,Ñuñoa,Instagram,Espresso,2,Esperé 13 minutos por un Espresso. Inaceptable para un café.
+RC-0074,2026-04-10 14:34,Santiago Centro,Instagram,Jugo de naranja,1,Compré un Jugo de naranja y estaba duro como piedra. Claramente del día anterior.
+RC-0014,2026-04-14 21:34,Santiago Centro,En tienda,Chai Latte,1,Olor desagradable al entrar. Como a comida guardada.
+RC-0199,2026-04-18 07:59,Santiago Centro,En tienda,Cheesecake,2,"Horrible la espera, 33 min por un Cheesecake. El local estaba lleno y un solo cajero."
+RC-0323,2026-04-27 07:35,Santiago Centro,En tienda,Croissant,3,"Pedí Croissant sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0115,2026-05-10 16:32,Providencia,WhatsApp,Jugo de naranja,2,El barista fue muy grosero cuando le pedí que corrigiera mi pedido.
+RC-0330,2026-04-26 07:18,Ñuñoa,Instagram,Muffin de arándanos,2,Entré a las 9:35 y recién a las 11:00 me entregaron mi Muffin de arándanos. Pésimo.
+RC-0148,2026-05-11 15:18,Santiago Centro,Google Reviews,Tostado mixto,2,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0032,2026-04-20 20:50,Ñuñoa,Instagram,Chai Latte,1,Pedí dos Chai Latte y me dieron uno solo. Tuve que reclamar.
+RC-0209,2026-05-01 12:11,Las Condes,En tienda,Sandwich de pollo,2,Cobran $5900 por un Sandwich de pollo y ni siquiera tiene buen sabor.
+RC-0085,2026-04-27 09:12,Ñuñoa,En tienda,Brownie,4,"Horrible la espera, 20 min por un Brownie. El local estaba lleno y un solo cajero."
+RC-0360,2026-04-25 17:24,Las Condes,En tienda,Brownie,1,Las mesas estaban pegajosas. Tuve que limpiar yo mismo con servilletas.
+RC-0133,2026-04-03 12:59,Las Condes,Instagram,Jugo de naranja,2,Le pedí al mesero que limpiara la mesa y me dijo 'ya voy' y nunca fue.
+RC-0069,2026-04-30 08:20,Providencia,Google Reviews,Cookie,2,"El Cookie estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0030,2026-05-10 18:09,Santiago Centro,Google Reviews,Tostado mixto,4,"Por $5500 que cobran por un Tostado mixto, esperaría mucho mejor calidad."
+RC-0183,2026-04-09 15:18,Providencia,En tienda,Cheesecake,3,"Pedí Cheesecake sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0013,2026-05-02 20:04,Providencia,WhatsApp,Cappuccino,3,"Por $5900 que cobran por un Cappuccino, esperaría mucho mejor calidad."
+RC-0067,2026-05-14 20:17,Providencia,En tienda,Jugo de naranja,1,Había restos de comida en el piso. Se nota que no barren.
+RC-0152,2026-04-02 08:25,Santiago Centro,En tienda,Brownie,2,Mi Brownie estaba frío. Pésima calidad.
+RC-0095,2026-05-04 08:47,Santiago Centro,Instagram,Brownie,4,Fui en la mañana y la espera fue de 30 minutos. Perdí el metro.
+RC-0039,2026-04-27 21:40,Santiago Centro,WhatsApp,Jugo de naranja,1,"Me equivocaron el pedido y cuando reclamé, el barista se enojó."
+RC-0240,2026-04-18 17:05,Las Condes,WhatsApp,Flat White,2,Cero empatía del personal. Mi hijo botó su Flat White y ni se inmutaron.
+RC-0270,2026-04-04 07:09,Ñuñoa,En tienda,Cookie,1,"El Cookie estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0348,2026-05-05 11:40,Santiago Centro,WhatsApp,Croissant,1,Mi Croissant tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0171,2026-04-12 09:30,Providencia,Google Reviews,Chai Latte,3,Pedí un cambio de Chai Latte porque estaba malo y me dijeron que no se podía.
+RC-0235,2026-04-04 13:40,Las Condes,WhatsApp,Chai Latte,2,La cajera estaba en el teléfono mientras me atendía. Cero profesionalismo.
+RC-0079,2026-04-23 09:27,Ñuñoa,WhatsApp,Cappuccino,2,Soy cliente frecuente pero 17 minutos de espera es mucho. Revisen la dotación.
+RC-0109,2026-04-30 21:04,Providencia,WhatsApp,Sandwich de pollo,1,Subieron los precios sin mejorar nada. $5500 por un Sandwich de pollo simple.
+RC-0091,2026-04-16 20:23,Santiago Centro,WhatsApp,Muffin de arándanos,1,"Horrible la espera, 32 min por un Muffin de arándanos. El local estaba lleno y un solo cajero."
+RC-0248,2026-04-22 19:27,Providencia,Google Reviews,Croissant,1,"Pedí Croissant sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0163,2026-04-19 08:36,Ñuñoa,Instagram,Cookie,4,"Me equivocaron el pedido y cuando reclamé, el barista se enojó."
+RC-0054,2026-05-02 10:22,Las Condes,Instagram,Brownie,2,Cobran $4500 por un Brownie y ni siquiera tiene buen sabor.
+RC-0276,2026-05-07 17:48,Santiago Centro,Google Reviews,Tostado mixto,3,Las mesas estaban pegajosas. Tuve que limpiar yo mismo con servilletas.
+RC-0072,2026-05-03 09:17,Ñuñoa,Instagram,Brownie,2,Siempre demoran. Hoy fueron 16 minutos por un Brownie. Ya es costumbre.
+RC-0286,2026-04-06 13:35,Providencia,Instagram,Brownie,2,Pedí un cambio de Brownie porque estaba malo y me dijeron que no se podía.
+RC-0307,2026-04-20 09:06,Ñuñoa,Google Reviews,Flat White,2,Esperé 21 minutos por un Flat White. Inaceptable para un café.
+RC-0338,2026-04-22 14:45,Providencia,Google Reviews,Cheesecake,3,Starbucks cobra lo mismo y al menos es consistente. Acá $4900 por un Cheesecake mediocre.
+RC-0103,2026-04-02 09:17,Ñuñoa,Instagram,Mocha,2,El personal estaba conversando entre ellos y nos ignoraron por 5 minutos.
+RC-0213,2026-04-07 19:15,Providencia,Instagram,Espresso,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0285,2026-04-03 13:05,Las Condes,Instagram,Cookie,4,"Por $4900 que cobran por un Cookie, esperaría mucho mejor calidad."
+RC-0340,2026-04-22 10:18,Ñuñoa,WhatsApp,Cookie,2,"Horrible la espera, 32 min por un Cookie. El local estaba lleno y un solo cajero."
+RC-0114,2026-04-18 07:03,Ñuñoa,Instagram,Espresso,4,Esperé 23 minutos por un Espresso. Inaceptable para un café.
+RC-0246,2026-04-28 08:29,Providencia,Google Reviews,Latte,1,Había restos de comida en el piso. Se nota que no barren.
+RC-0255,2026-04-03 21:14,Providencia,WhatsApp,Jugo de naranja,1,Starbucks cobra lo mismo y al menos es consistente. Acá $3900 por un Jugo de naranja mediocre.
+RC-0260,2026-04-02 13:54,Las Condes,En tienda,Latte,1,Pedí dos Latte y me dieron uno solo. Tuve que reclamar.
+RC-0118,2026-05-06 17:24,Providencia,WhatsApp,Cookie,1,"Pedí Cookie sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0208,2026-04-20 07:25,Las Condes,WhatsApp,Jugo de naranja,2,El personal estaba conversando entre ellos y nos ignoraron por 5 minutos.
+RC-0002,2026-05-06 10:45,Providencia,Instagram,Jugo de naranja,1,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0322,2026-04-16 08:29,Santiago Centro,Instagram,Brownie,1,Mi Brownie tenía un pelo adentro. Muy desagradable.
+RC-0271,2026-04-22 11:20,Providencia,Google Reviews,Tostado mixto,3,Pedí un Tostado mixto para llevar y esperé 32 minutos. Más rápido lo hacía yo.
+RC-0308,2026-05-14 09:21,Santiago Centro,Instagram,Cappuccino,4,No hay opción económica. El Cappuccino más barato sale $3500.
+RC-0362,2026-04-12 09:23,Las Condes,En tienda,Chai Latte,2,No hay opción económica. El Chai Latte más barato sale $3900.
+RC-0309,2026-04-02 16:32,Las Condes,Instagram,Chai Latte,2,Mi Chai Latte estaba frío. Pésima calidad.
+RC-0284,2026-05-03 16:57,Providencia,WhatsApp,Cappuccino,3,Cero empatía del personal. Mi hijo botó su Cappuccino y ni se inmutaron.
+RC-0066,2026-04-18 15:34,Santiago Centro,Google Reviews,Brownie,3,Mi Brownie tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0205,2026-04-07 07:05,Santiago Centro,Google Reviews,Cookie,2,"El Cookie estaba demasiado dulce, imposible de tomar."
+RC-0189,2026-04-26 21:15,Las Condes,En tienda,Jugo de naranja,3,Subieron los precios sin mejorar nada. $5200 por un Jugo de naranja simple.
+RC-0293,2026-05-03 13:40,Santiago Centro,WhatsApp,Mocha,3,No hay opción económica. El Mocha más barato sale $5900.
+RC-0320,2026-04-28 17:46,Providencia,Instagram,Cappuccino,2,Compré un Cappuccino y estaba duro como piedra. Claramente del día anterior.
+RC-0325,2026-04-01 12:22,Las Condes,En tienda,Brownie,4,Cobran $5200 por un Brownie y ni siquiera tiene buen sabor.
+RC-0226,2026-05-05 10:48,Ñuñoa,WhatsApp,Latte,2,Pedí un Latte para llevar y esperé 35 minutos. Más rápido lo hacía yo.
+RC-0303,2026-05-04 11:26,Santiago Centro,En tienda,Americano,1,Llegué apurado y esperé 22 min. Solo pedí un Americano. No vuelvo.
+RC-0052,2026-04-10 13:11,Santiago Centro,En tienda,Cheesecake,2,Olor desagradable al entrar. Como a comida guardada.
+RC-0009,2026-04-04 20:07,Providencia,Google Reviews,Latte,1,"Pedí Latte sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0390,2026-04-07 18:17,Las Condes,WhatsApp,Americano,2,Subieron los precios sin mejorar nada. $4200 por un Americano simple.
+RC-0034,2026-04-28 12:32,Ñuñoa,Google Reviews,Sandwich de pollo,2,Esperé 25 minutos por un Sandwich de pollo. Inaceptable para un café.
+RC-0318,2026-05-07 17:28,Santiago Centro,Instagram,Cookie,1,Mi Cookie estaba frío. Pésima calidad.
+RC-0229,2026-05-03 21:43,Ñuñoa,Google Reviews,Muffin de arándanos,3,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0385,2026-04-08 21:05,Providencia,WhatsApp,Espresso,1,Olvidaron mi Espresso en el pedido. Solo recibí la mitad.
+RC-0025,2026-04-23 21:04,Las Condes,Instagram,Jugo de naranja,3,"Por $4900 que cobran por un Jugo de naranja, esperaría mucho mejor calidad."
+RC-0294,2026-04-23 09:53,Ñuñoa,En tienda,Flat White,2,Pedí mi Flat White con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0377,2026-04-13 07:50,Ñuñoa,Instagram,Brownie,3,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0105,2026-04-04 09:10,Providencia,Google Reviews,Flat White,2,Pedí mi Flat White con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0157,2026-05-07 11:30,Santiago Centro,WhatsApp,Chai Latte,2,Pedí mi Chai Latte con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0073,2026-04-05 11:49,Las Condes,Instagram,Cookie,3,Cobran $4900 por un Cookie y ni siquiera tiene buen sabor.
+RC-0174,2026-04-27 18:35,Ñuñoa,En tienda,Tostado mixto,2,Pedí dos Tostado mixto y me dieron uno solo. Tuve que reclamar.
+RC-0394,2026-04-19 12:20,Las Condes,Instagram,Muffin de arándanos,3,Me pareció carísimo. $5500 por un Muffin de arándanos pequeño.
+RC-0231,2026-04-26 15:47,Providencia,En tienda,Mocha,3,Mi Mocha tenía un pelo adentro. Muy desagradable.
+RC-0350,2026-04-11 09:14,Las Condes,Google Reviews,Cappuccino,3,Los precios subieron de nuevo. El Cappuccino costaba $2625 y ahora $3500.
+RC-0187,2026-04-24 08:34,Santiago Centro,Google Reviews,Chai Latte,2,Olor desagradable al entrar. Como a comida guardada.
+RC-0100,2026-04-06 13:06,Providencia,WhatsApp,Brownie,1,Me cobraron un Brownie que nunca pedí.
+RC-0218,2026-04-26 17:11,Las Condes,WhatsApp,Cheesecake,1,Mi Cheesecake tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0298,2026-04-18 17:20,Ñuñoa,WhatsApp,Americano,3,Mi Americano venía sin tapa y se derramó entero en el auto.
+RC-0182,2026-04-07 16:02,Providencia,WhatsApp,Americano,2,El barista fue muy grosero cuando le pedí que corrigiera mi pedido.
+RC-0062,2026-04-20 16:39,Santiago Centro,En tienda,Tostado mixto,1,Demasiada espera. Pedí un Tostado mixto y me lo entregaron después de 18 minutos.
+RC-0312,2026-05-03 18:39,Providencia,Google Reviews,Jugo de naranja,4,Demasiada espera. Pedí un Jugo de naranja y me lo entregaron después de 18 minutos.
+RC-0169,2026-04-19 09:41,Ñuñoa,En tienda,Jugo de naranja,3,"Horrible la espera, 20 min por un Jugo de naranja. El local estaba lleno y un solo cajero."
+RC-0228,2026-04-14 20:13,Las Condes,WhatsApp,Cheesecake,2,Cobran $4200 por un Cheesecake y ni siquiera tiene buen sabor.
+RC-0311,2026-04-14 18:43,Las Condes,Instagram,Croissant,1,Los precios subieron de nuevo. El Croissant costaba $3675 y ahora $4900.
+RC-0261,2026-04-09 10:52,Las Condes,WhatsApp,Cheesecake,1,Pedí mi Cheesecake con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0098,2026-04-07 19:44,Santiago Centro,WhatsApp,Sandwich de pollo,2,"El Sandwich de pollo estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0345,2026-05-06 08:36,Ñuñoa,En tienda,Chai Latte,1,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0164,2026-04-23 21:28,Providencia,En tienda,Americano,1,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0381,2026-04-22 19:29,Las Condes,En tienda,Jugo de naranja,3,Muy caro para lo que ofrecen. $4900 por un Jugo de naranja es un robo.
+RC-0391,2026-04-09 21:54,Santiago Centro,WhatsApp,Tostado mixto,3,El personal estaba conversando entre ellos y nos ignoraron por 5 minutos.
+RC-0335,2026-05-15 17:03,Ñuñoa,WhatsApp,Brownie,2,Pedí Brownie descafeinado y me dieron con cafeína. No pude dormir.
+RC-0190,2026-04-30 08:51,Santiago Centro,Instagram,Muffin de arándanos,3,Starbucks cobra lo mismo y al menos es consistente. Acá $5200 por un Muffin de arándanos mediocre.
+RC-0068,2026-04-06 14:22,Santiago Centro,Instagram,Brownie,3,"El Brownie estaba demasiado dulce, imposible de tomar."
+RC-0300,2026-04-22 18:45,Las Condes,WhatsApp,Muffin de arándanos,1,Actitud pésima. Como si te hicieran un favor vendiéndote un Muffin de arándanos.
+RC-0116,2026-04-29 08:51,Providencia,Instagram,Brownie,2,Los precios subieron de nuevo. El Brownie costaba $3150 y ahora $4200.
+RC-0220,2026-05-13 09:31,Ñuñoa,WhatsApp,Chai Latte,2,Me aburrí de esperar. 30 minutos y mi Chai Latte todavía no salía. Me fui.
+RC-0136,2026-04-29 09:45,Ñuñoa,Instagram,Sandwich de pollo,4,Esperé 23 minutos por un Sandwich de pollo. Inaceptable para un café.
+RC-0278,2026-05-12 09:38,Santiago Centro,Google Reviews,Mocha,3,Los precios subieron de nuevo. El Mocha costaba $3375 y ahora $4500.
+RC-0296,2026-04-15 11:38,Providencia,WhatsApp,Chai Latte,2,Mi Chai Latte venía sin tapa y se derramó entero en el auto.
+RC-0142,2026-05-15 17:11,Las Condes,WhatsApp,Americano,3,Los precios subieron de nuevo. El Americano costaba $3375 y ahora $4500.
+RC-0370,2026-04-19 16:56,Providencia,Google Reviews,Sandwich de pollo,2,El barista fue muy grosero cuando le pedí que corrigiera mi pedido.
+RC-0251,2026-04-18 20:04,Ñuñoa,Google Reviews,Cappuccino,3,Mi Cappuccino estaba frío. Pésima calidad.
+RC-0310,2026-05-13 08:41,Providencia,Google Reviews,Chai Latte,2,Pedí mi Chai Latte con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0083,2026-05-09 18:31,Providencia,En tienda,Cheesecake,1,Pedí dos Cheesecake y me dieron uno solo. Tuve que reclamar.
+RC-0090,2026-05-08 18:46,Santiago Centro,Instagram,Brownie,1,"Pedí Brownie sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0354,2026-05-02 09:06,Ñuñoa,En tienda,Muffin de arándanos,1,Llegué apurado y esperé 29 min. Solo pedí un Muffin de arándanos. No vuelvo.
+RC-0048,2026-04-02 10:12,Providencia,WhatsApp,Cappuccino,2,Pedí dos Cappuccino y me dieron uno solo. Tuve que reclamar.
+RC-0342,2026-05-03 07:32,Ñuñoa,En tienda,Mocha,2,La fila era interminable. 28 minutos para un simple Mocha.
+RC-0275,2026-04-07 08:00,Ñuñoa,Instagram,Muffin de arándanos,2,Llegué apurado y esperé 25 min. Solo pedí un Muffin de arándanos. No vuelvo.
+RC-0126,2026-04-06 12:14,Santiago Centro,En tienda,Croissant,4,Entré a las 7:02 y recién a las 7:18 me entregaron mi Croissant. Pésimo.
+RC-0179,2026-04-24 21:24,Santiago Centro,En tienda,Croissant,1,"El Croissant tenía un sabor raro, como si la leche estuviera cortada."
+RC-0139,2026-05-04 12:25,Las Condes,Google Reviews,Espresso,4,Nadie me saludó al entrar. Me sentí invisible.
+RC-0076,2026-04-07 09:54,Ñuñoa,Instagram,Cappuccino,4,Entré a las 7:30 y recién a las 8:54 me entregaron mi Cappuccino. Pésimo.
+RC-0144,2026-04-09 12:41,Providencia,Instagram,Mocha,4,"Horrible la espera, 16 min por un Mocha. El local estaba lleno y un solo cajero."
+RC-0206,2026-05-07 15:10,Las Condes,Google Reviews,Flat White,2,Cobran $5900 por un Flat White y ni siquiera tiene buen sabor.
+RC-0181,2026-04-23 09:17,Santiago Centro,En tienda,Tostado mixto,1,Mi Tostado mixto estaba frío. Pésima calidad.
+RC-0214,2026-04-17 10:32,Providencia,WhatsApp,Americano,2,Olvidaron mi Americano en el pedido. Solo recibí la mitad.
+RC-0244,2026-05-15 13:05,Santiago Centro,Instagram,Flat White,3,Había restos de comida en el piso. Se nota que no barren.
+RC-0313,2026-04-27 09:10,Ñuñoa,Google Reviews,Mocha,4,Siempre demoran. Hoy fueron 19 minutos por un Mocha. Ya es costumbre.
+RC-0035,2026-04-24 13:04,Las Condes,En tienda,Croissant,2,Starbucks cobra lo mismo y al menos es consistente. Acá $4900 por un Croissant mediocre.
+RC-0186,2026-04-04 15:26,Santiago Centro,WhatsApp,Chai Latte,1,"Por $4900 que cobran por un Chai Latte, esperaría mucho mejor calidad."
+RC-0222,2026-05-15 09:32,Ñuñoa,WhatsApp,Cappuccino,2,Pedí un Cappuccino para llevar y esperé 27 minutos. Más rápido lo hacía yo.
+RC-0324,2026-04-04 20:14,Ñuñoa,Google Reviews,Cheesecake,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0239,2026-04-27 16:43,Las Condes,Instagram,Cappuccino,2,Pedí mi Cappuccino con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0382,2026-05-14 18:14,Las Condes,Instagram,Brownie,2,Starbucks cobra lo mismo y al menos es consistente. Acá $3500 por un Brownie mediocre.
+RC-0050,2026-04-26 18:12,Santiago Centro,WhatsApp,Americano,1,15 minutos esperando un Americano. No hay personal suficiente.
+RC-0387,2026-05-03 12:25,Providencia,En tienda,Latte,1,Pedí mi Latte para llevar y me lo sirvieron en taza. No escuchan.
+RC-0351,2026-05-13 10:16,Ñuñoa,Instagram,Mocha,1,Fui en la mañana y la espera fue de 16 minutos. Perdí el metro.
+RC-0089,2026-04-03 07:19,Las Condes,Google Reviews,Muffin de arándanos,3,No hay opción económica. El Muffin de arándanos más barato sale $4200.
+RC-0352,2026-04-21 14:28,Las Condes,WhatsApp,Cappuccino,1,Cero empatía del personal. Mi hijo botó su Cappuccino y ni se inmutaron.
+RC-0368,2026-05-14 17:27,Providencia,Instagram,Sandwich de pollo,2,El baño estaba asqueroso. Sin jabón y sin papel.
+RC-0202,2026-05-09 19:39,Ñuñoa,Instagram,Espresso,2,Starbucks cobra lo mismo y al menos es consistente. Acá $4900 por un Espresso mediocre.
+RC-0143,2026-04-30 12:35,Ñuñoa,Google Reviews,Sandwich de pollo,2,Pedí un Sandwich de pollo para llevar y esperé 35 minutos. Más rápido lo hacía yo.
+RC-0380,2026-05-06 08:32,Providencia,En tienda,Muffin de arándanos,2,Me trajeron un Muffin de arándanos con el vaso sucio. Asqueroso.
+RC-0060,2026-05-01 09:52,Ñuñoa,WhatsApp,Espresso,4,16 minutos esperando un Espresso. No hay personal suficiente.
+RC-0125,2026-05-03 09:53,Santiago Centro,En tienda,Brownie,1,"El Brownie estaba demasiado dulce, imposible de tomar."
+RC-0033,2026-05-14 20:34,Santiago Centro,Google Reviews,Cappuccino,2,Me trajeron un Cappuccino con el vaso sucio. Asqueroso.
+RC-0028,2026-04-11 18:28,Ñuñoa,Instagram,Brownie,1,Mi Brownie tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0264,2026-05-12 11:31,Las Condes,WhatsApp,Latte,2,Pedí un Latte y me trajeron otra cosa completamente distinta.
+RC-0344,2026-05-12 20:04,Santiago Centro,Google Reviews,Sandwich de pollo,1,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0180,2026-05-04 09:46,Santiago Centro,En tienda,Flat White,2,Muy caro para lo que ofrecen. $5500 por un Flat White es un robo.
+RC-0237,2026-04-25 08:46,Las Condes,Google Reviews,Muffin de arándanos,3,Starbucks cobra lo mismo y al menos es consistente. Acá $4200 por un Muffin de arándanos mediocre.
+RC-0399,2026-04-19 14:40,Las Condes,Instagram,Brownie,2,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0092,2026-04-30 08:42,Providencia,Instagram,Tostado mixto,1,Mi Tostado mixto estaba frío. Pésima calidad.
+RC-0358,2026-05-01 12:02,Las Condes,Instagram,Flat White,2,Nadie me saludó al entrar. Me sentí invisible.
+RC-0016,2026-04-22 08:32,Providencia,WhatsApp,Brownie,3,Mi Brownie tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0161,2026-04-21 09:29,Santiago Centro,Instagram,Croissant,4,Starbucks cobra lo mismo y al menos es consistente. Acá $4900 por un Croissant mediocre.
+RC-0195,2026-05-13 14:01,Santiago Centro,WhatsApp,Espresso,2,Esperé 28 minutos por un Espresso. Inaceptable para un café.
+RC-0087,2026-04-17 15:07,Providencia,WhatsApp,Flat White,3,"Me cobraron de más y cuando lo hice notar, la cajera puso los ojos en blanco."
+RC-0395,2026-04-11 17:51,Las Condes,Instagram,Cookie,2,Subieron los precios sin mejorar nada. $3900 por un Cookie simple.
+RC-0304,2026-04-06 14:21,Las Condes,Google Reviews,Espresso,2,Muy caro para lo que ofrecen. $4900 por un Espresso es un robo.
+RC-0024,2026-04-09 17:41,Santiago Centro,Instagram,Espresso,2,"El Espresso tenía un sabor raro, como si la leche estuviera cortada."
+RC-0282,2026-05-07 07:09,Ñuñoa,WhatsApp,Croissant,1,Nadie me saludó al entrar. Me sentí invisible.
+RC-0349,2026-04-01 16:38,Providencia,WhatsApp,Flat White,4,Nadie me saludó al entrar. Me sentí invisible.
+RC-0064,2026-04-05 17:14,Santiago Centro,En tienda,Chai Latte,3,No hay opción económica. El Chai Latte más barato sale $4500.
+RC-0023,2026-05-10 08:26,Providencia,WhatsApp,Muffin de arándanos,1,Vi una mosca cerca de las vitrinas de comida. Inaceptable.
+RC-0363,2026-05-12 20:26,Las Condes,Google Reviews,Cheesecake,4,Me aburrí de esperar. 17 minutos y mi Cheesecake todavía no salía. Me fui.
+RC-0329,2026-04-09 08:24,Las Condes,WhatsApp,Brownie,3,Starbucks cobra lo mismo y al menos es consistente. Acá $5500 por un Brownie mediocre.
+RC-0040,2026-04-28 10:11,Providencia,WhatsApp,Espresso,3,Pedí mi Espresso para llevar y me lo sirvieron en taza. No escuchan.
+RC-0263,2026-05-02 07:24,Santiago Centro,Google Reviews,Muffin de arándanos,1,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0289,2026-05-01 21:17,Providencia,Google Reviews,Flat White,4,Cobran $5900 por un Flat White y ni siquiera tiene buen sabor.
+RC-0122,2026-04-29 07:26,Las Condes,En tienda,Cheesecake,1,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0378,2026-04-18 19:25,Providencia,Instagram,Americano,4,Cero empatía del personal. Mi hijo botó su Americano y ni se inmutaron.
+RC-0292,2026-04-12 10:56,Providencia,En tienda,Espresso,1,Pedí dos Espresso y me dieron uno solo. Tuve que reclamar.
+RC-0341,2026-04-03 17:56,Las Condes,En tienda,Chai Latte,3,Nadie me saludó al entrar. Me sentí invisible.
+RC-0011,2026-04-17 15:48,Providencia,En tienda,Flat White,1,32 minutos esperando un Flat White. No hay personal suficiente.
+RC-0003,2026-04-22 11:09,Santiago Centro,WhatsApp,Brownie,1,"El Brownie tenía un sabor raro, como si la leche estuviera cortada."
+RC-0266,2026-04-18 09:01,Santiago Centro,Google Reviews,Espresso,1,Me trajeron un Espresso con el vaso sucio. Asqueroso.
+RC-0357,2026-05-03 14:42,Ñuñoa,En tienda,Cappuccino,3,28 minutos esperando un Cappuccino. No hay personal suficiente.
+RC-0262,2026-04-09 08:57,Santiago Centro,En tienda,Espresso,2,Pedí mi Espresso con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0031,2026-05-13 20:47,Santiago Centro,WhatsApp,Chai Latte,3,Pedí mi Chai Latte con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0367,2026-04-10 16:06,Santiago Centro,En tienda,Brownie,3,"El Brownie estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0071,2026-04-11 11:35,Las Condes,Instagram,Cookie,1,La fila era interminable. 15 minutos para un simple Cookie.
+RC-0204,2026-04-25 12:23,Las Condes,Google Reviews,Brownie,2,Me trajeron un Brownie con el vaso sucio. Asqueroso.
+RC-0043,2026-05-15 09:45,Santiago Centro,Instagram,Brownie,2,Compré un Brownie y estaba duro como piedra. Claramente del día anterior.
+RC-0364,2026-04-04 09:16,Las Condes,WhatsApp,Cheesecake,3,Subieron los precios sin mejorar nada. $3500 por un Cheesecake simple.
+RC-0355,2026-04-02 20:32,Providencia,En tienda,Chai Latte,2,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0400,2026-05-06 14:08,Ñuñoa,WhatsApp,Cheesecake,4,"Por $5900 que cobran por un Cheesecake, esperaría mucho mejor calidad."
+RC-0121,2026-04-05 11:54,Las Condes,WhatsApp,Croissant,2,Muy caro para lo que ofrecen. $4200 por un Croissant es un robo.
+RC-0058,2026-04-07 08:12,Ñuñoa,Instagram,Brownie,2,Entré a las 7:03 y recién a las 7:23 me entregaron mi Brownie. Pésimo.
+RC-0305,2026-05-02 19:48,Las Condes,Google Reviews,Croissant,1,Subieron los precios sin mejorar nada. $5500 por un Croissant simple.
+RC-0027,2026-05-03 14:16,Ñuñoa,En tienda,Croissant,2,Pedí mi Croissant con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0185,2026-05-04 12:44,Santiago Centro,Google Reviews,Jugo de naranja,1,"El Jugo de naranja estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0392,2026-04-07 18:10,Santiago Centro,En tienda,Cookie,2,Siempre demoran. Hoy fueron 32 minutos por un Cookie. Ya es costumbre.
+RC-0153,2026-04-19 15:00,Santiago Centro,WhatsApp,Sandwich de pollo,1,Mi Sandwich de pollo venía sin tapa y se derramó entero en el auto.
+RC-0393,2026-05-06 15:59,Ñuñoa,Google Reviews,Latte,2,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0130,2026-04-05 14:34,Ñuñoa,WhatsApp,Cookie,2,Pedí un Cookie para llevar y esperé 27 minutos. Más rápido lo hacía yo.
+RC-0283,2026-05-04 13:34,Santiago Centro,En tienda,Muffin de arándanos,3,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0022,2026-04-04 15:05,Las Condes,Google Reviews,Croissant,2,Los precios subieron de nuevo. El Croissant costaba $4125 y ahora $5500.
+RC-0082,2026-05-07 12:36,Santiago Centro,WhatsApp,Cheesecake,2,Compré un Cheesecake y estaba duro como piedra. Claramente del día anterior.
+RC-0166,2026-04-01 15:59,Las Condes,WhatsApp,Jugo de naranja,2,Mi Jugo de naranja tenía un pelo adentro. Muy desagradable.
+RC-0302,2026-04-27 08:56,Ñuñoa,Google Reviews,Jugo de naranja,2,Demasiada espera. Pedí un Jugo de naranja y me lo entregaron después de 13 minutos.
+RC-0373,2026-05-07 12:49,Ñuñoa,WhatsApp,Latte,4,"Me cobraron de más y cuando lo hice notar, la cajera puso los ojos en blanco."
+RC-0243,2026-04-01 11:13,Providencia,Google Reviews,Chai Latte,3,Soy cliente frecuente pero 28 minutos de espera es mucho. Revisen la dotación.
+RC-0107,2026-04-01 10:19,Providencia,En tienda,Flat White,2,Cobran $3900 por un Flat White y ni siquiera tiene buen sabor.
+RC-0267,2026-04-18 15:52,Las Condes,WhatsApp,Cheesecake,3,No hay opción económica. El Cheesecake más barato sale $5200.
+RC-0049,2026-04-11 16:38,Ñuñoa,WhatsApp,Flat White,4,"Por $3500 que cobran por un Flat White, esperaría mucho mejor calidad."
+RC-0236,2026-04-09 16:14,Providencia,Instagram,Sandwich de pollo,1,El baño estaba asqueroso. Sin jabón y sin papel.
+RC-0102,2026-04-18 16:14,Providencia,En tienda,Cheesecake,3,Olvidaron mi Cheesecake en el pedido. Solo recibí la mitad.
+RC-0018,2026-04-22 19:55,Santiago Centro,Google Reviews,Chai Latte,3,Pedí un Chai Latte y estaba quemado. No es primera vez.
+RC-0127,2026-05-15 20:08,Santiago Centro,Instagram,Espresso,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0389,2026-04-24 08:31,Ñuñoa,En tienda,Cookie,1,Fui en la mañana y la espera fue de 24 minutos. Perdí el metro.
+RC-0198,2026-04-04 17:00,Santiago Centro,Google Reviews,Croissant,1,El piso estaba mojado y resbaloso. Casi me caigo.
+RC-0356,2026-05-12 19:09,Santiago Centro,Google Reviews,Cookie,1,Mi Cookie tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0063,2026-05-06 08:10,Las Condes,Instagram,Jugo de naranja,2,Me aburrí de esperar. 21 minutos y mi Jugo de naranja todavía no salía. Me fui.
+RC-0007,2026-04-15 20:02,Providencia,WhatsApp,Americano,1,Pedí mi Americano con leche de almendras y vino con leche normal. Soy intolerante a la lactosa.
+RC-0196,2026-04-12 08:58,Santiago Centro,Google Reviews,Cheesecake,2,La fila era interminable. 28 minutos para un simple Cheesecake.
+RC-0129,2026-05-11 15:36,Providencia,Google Reviews,Mocha,1,"Pedí Mocha sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0099,2026-04-26 13:46,Santiago Centro,Instagram,Flat White,1,23 minutos esperando un Flat White. No hay personal suficiente.
+RC-0093,2026-05-08 10:52,Las Condes,Instagram,Tostado mixto,4,"Por $3500 que cobran por un Tostado mixto, esperaría mucho mejor calidad."
+RC-0376,2026-05-10 17:33,Santiago Centro,En tienda,Brownie,2,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0279,2026-05-13 07:19,Ñuñoa,WhatsApp,Cappuccino,2,Siempre demoran. Hoy fueron 13 minutos por un Cappuccino. Ya es costumbre.
+RC-0037,2026-04-14 13:50,Ñuñoa,WhatsApp,Croissant,1,Mi Croissant tenía un pelo adentro. Muy desagradable.
+RC-0201,2026-04-25 14:47,Ñuñoa,WhatsApp,Sandwich de pollo,3,"Horrible la espera, 23 min por un Sandwich de pollo. El local estaba lleno y un solo cajero."
+RC-0137,2026-05-13 17:25,Providencia,En tienda,Cappuccino,2,"Me cobraron de más y cuando lo hice notar, la cajera puso los ojos en blanco."
+RC-0029,2026-04-03 11:23,Las Condes,En tienda,Muffin de arándanos,1,Muy caro para lo que ofrecen. $4500 por un Muffin de arándanos es un robo.
+RC-0075,2026-04-03 12:47,Santiago Centro,En tienda,Tostado mixto,2,"El Tostado mixto se veía viejo, reseco. Claramente no era fresco."
+RC-0042,2026-05-04 08:40,Ñuñoa,WhatsApp,Flat White,1,La fila era interminable. 22 minutos para un simple Flat White.
+RC-0170,2026-04-12 08:47,Ñuñoa,WhatsApp,Cappuccino,1,La fila era interminable. 31 minutos para un simple Cappuccino.
+RC-0017,2026-04-07 08:42,Las Condes,WhatsApp,Cookie,1,Pedí mi Cookie para llevar y me lo sirvieron en taza. No escuchan.
+RC-0238,2026-05-12 17:09,Las Condes,WhatsApp,Croissant,3,Me aburrí de esperar. 17 minutos y mi Croissant todavía no salía. Me fui.
+RC-0191,2026-04-10 07:16,Las Condes,WhatsApp,Flat White,3,Subieron los precios sin mejorar nada. $4500 por un Flat White simple.
+RC-0256,2026-04-05 16:36,Santiago Centro,WhatsApp,Americano,2,Llegué apurado y esperé 21 min. Solo pedí un Americano. No vuelvo.
+RC-0160,2026-05-03 19:39,Santiago Centro,En tienda,Sandwich de pollo,2,Muy caro para lo que ofrecen. $4500 por un Sandwich de pollo es un robo.
+RC-0216,2026-05-04 14:22,Las Condes,WhatsApp,Mocha,1,Pedí mi Mocha para llevar y me lo sirvieron en taza. No escuchan.
+RC-0176,2026-05-14 10:45,Providencia,Google Reviews,Jugo de naranja,1,El basurero estaba rebalsado. Llevaba horas así según un mesero.
+RC-0112,2026-04-16 08:09,Las Condes,Google Reviews,Tostado mixto,2,Le pregunté por las opciones de leche y me respondió con mala cara.
+RC-0253,2026-05-05 19:50,Las Condes,Google Reviews,Espresso,4,"Me equivocaron el pedido y cuando reclamé, el barista se enojó."
+RC-0008,2026-04-10 11:08,Santiago Centro,Instagram,Cheesecake,2,Compré un Cheesecake y estaba duro como piedra. Claramente del día anterior.
+RC-0347,2026-05-09 08:18,Ñuñoa,Instagram,Cookie,2,"Me equivocaron el pedido y cuando reclamé, el barista se enojó."
+RC-0047,2026-04-18 19:53,Santiago Centro,En tienda,Brownie,2,Mi Brownie tenía una capa de espuma inexistente. En otros lados lo hacen bien.
+RC-0120,2026-05-12 17:27,Providencia,Google Reviews,Cappuccino,4,Pedí un cambio de Cappuccino porque estaba malo y me dijeron que no se podía.
+RC-0369,2026-04-23 16:51,Santiago Centro,En tienda,Latte,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0225,2026-04-11 19:29,Ñuñoa,WhatsApp,Latte,3,"El Latte estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0065,2026-04-04 09:50,Providencia,WhatsApp,Muffin de arándanos,2,Cero empatía del personal. Mi hijo botó su Muffin de arándanos y ni se inmutaron.
+RC-0339,2026-04-21 15:14,Providencia,WhatsApp,Chai Latte,4,"Por $5500 que cobran por un Chai Latte, esperaría mucho mejor calidad."
+RC-0145,2026-04-08 15:09,Providencia,Google Reviews,Mocha,2,El Mocha no tenía sabor a nada. Muy aguado.
+RC-0053,2026-04-21 20:15,Ñuñoa,Google Reviews,Americano,3,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0096,2026-05-13 15:19,Providencia,En tienda,Jugo de naranja,3,El barista fue muy grosero cuando le pedí que corrigiera mi pedido.
+RC-0012,2026-05-09 12:31,Providencia,En tienda,Flat White,4,Soy cliente frecuente pero 19 minutos de espera es mucho. Revisen la dotación.
+RC-0375,2026-04-10 14:59,Providencia,Google Reviews,Americano,1,Olor desagradable al entrar. Como a comida guardada.
+RC-0026,2026-05-13 07:56,Ñuñoa,Google Reviews,Cappuccino,2,"Horrible la espera, 20 min por un Cappuccino. El local estaba lleno y un solo cajero."
+RC-0078,2026-04-15 07:05,Ñuñoa,WhatsApp,Jugo de naranja,3,Demasiada espera. Pedí un Jugo de naranja y me lo entregaron después de 17 minutos.
+RC-0010,2026-05-14 18:07,Providencia,WhatsApp,Tostado mixto,1,Mi Tostado mixto venía sin tapa y se derramó entero en el auto.
+RC-0165,2026-04-16 07:42,Las Condes,Google Reviews,Espresso,1,No hay opción económica. El Espresso más barato sale $5500.
+RC-0337,2026-04-12 09:47,Providencia,Instagram,Flat White,3,"Me equivocaron el pedido y cuando reclamé, el barista se enojó."
+RC-0372,2026-05-10 08:43,Ñuñoa,WhatsApp,Jugo de naranja,2,"Horrible la espera, 17 min por un Jugo de naranja. El local estaba lleno y un solo cajero."
+RC-0319,2026-04-29 07:04,Santiago Centro,Instagram,Brownie,2,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0343,2026-05-11 08:13,Providencia,En tienda,Cookie,3,Me dieron el pedido de otra persona. Tuve que esperar de nuevo.
+RC-0232,2026-04-05 14:34,Ñuñoa,En tienda,Flat White,1,Siempre demoran. Hoy fueron 22 minutos por un Flat White. Ya es costumbre.
+RC-0317,2026-04-25 08:54,Ñuñoa,En tienda,Latte,4,Llegué apurado y esperé 16 min. Solo pedí un Latte. No vuelvo.
+RC-0234,2026-04-13 18:58,Santiago Centro,Instagram,Brownie,2,"El Brownie tenía un sabor raro, como si la leche estuviera cortada."
+RC-0327,2026-04-13 18:21,Santiago Centro,Instagram,Cheesecake,3,"El Cheesecake se veía viejo, reseco. Claramente no era fresco."
+RC-0057,2026-04-21 08:47,Las Condes,En tienda,Americano,4,"Por $5900 que cobran por un Americano, esperaría mucho mejor calidad."
+RC-0149,2026-04-29 13:30,Las Condes,WhatsApp,Mocha,3,Me cobraron un Mocha que nunca pedí.
+RC-0379,2026-05-06 14:37,Ñuñoa,Google Reviews,Americano,1,Me aburrí de esperar. 26 minutos y mi Americano todavía no salía. Me fui.
+RC-0094,2026-04-12 08:42,Ñuñoa,Google Reviews,Tostado mixto,1,Pedí Tostado mixto descafeinado y me dieron con cafeína. No pude dormir.
+RC-0036,2026-05-15 11:35,Santiago Centro,Instagram,Sandwich de pollo,1,"El Sandwich de pollo se veía viejo, reseco. Claramente no era fresco."
+RC-0361,2026-05-02 19:30,Ñuñoa,Google Reviews,Jugo de naranja,1,Me cobraron un Jugo de naranja que nunca pedí.
+RC-0386,2026-05-02 09:48,Ñuñoa,WhatsApp,Tostado mixto,2,Pedí dos Tostado mixto y me dieron uno solo. Tuve que reclamar.
+RC-0138,2026-04-05 10:49,Las Condes,Instagram,Cheesecake,3,Muy caro para lo que ofrecen. $5900 por un Cheesecake es un robo.
+RC-0273,2026-04-12 16:20,Providencia,En tienda,Croissant,3,No hay opción económica. El Croissant más barato sale $3900.
+RC-0333,2026-04-25 09:03,Providencia,Google Reviews,Flat White,2,Había restos de comida en el piso. Se nota que no barren.
+RC-0146,2026-04-09 17:19,Ñuñoa,Google Reviews,Cheesecake,3,"Pedí Cheesecake sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0140,2026-04-17 19:16,Providencia,Instagram,Flat White,3,Olvidaron mi Flat White en el pedido. Solo recibí la mitad.
+RC-0314,2026-04-10 08:49,Santiago Centro,WhatsApp,Brownie,1,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0265,2026-05-11 19:34,Las Condes,En tienda,Jugo de naranja,3,Starbucks cobra lo mismo y al menos es consistente. Acá $5900 por un Jugo de naranja mediocre.
+RC-0123,2026-04-13 12:43,Santiago Centro,En tienda,Tostado mixto,4,Me pareció carísimo. $5500 por un Tostado mixto pequeño.
+RC-0321,2026-05-02 20:10,Santiago Centro,Instagram,Mocha,3,La fila era interminable. 20 minutos para un simple Mocha.
+RC-0217,2026-05-12 08:43,Ñuñoa,En tienda,Brownie,3,El mesón donde retiras el café tenía manchas de leche secas.
+RC-0041,2026-04-29 16:52,Ñuñoa,WhatsApp,Jugo de naranja,2,Le pedí al mesero que limpiara la mesa y me dijo 'ya voy' y nunca fue.
+RC-0135,2026-05-04 08:51,Ñuñoa,Instagram,Brownie,3,Llegué apurado y esperé 21 min. Solo pedí un Brownie. No vuelvo.
+RC-0113,2026-05-14 21:56,Santiago Centro,WhatsApp,Mocha,1,La vitrina de los pasteles tenía huellas de dedos por todos lados.
+RC-0194,2026-04-27 09:53,Providencia,Google Reviews,Espresso,2,Había restos de comida en el piso. Se nota que no barren.
+RC-0200,2026-05-08 09:48,Las Condes,En tienda,Flat White,2,Los precios subieron de nuevo. El Flat White costaba $3375 y ahora $4500.
+RC-0331,2026-04-13 10:39,Las Condes,WhatsApp,Sandwich de pollo,3,"Por $4200 que cobran por un Sandwich de pollo, esperaría mucho mejor calidad."
+RC-0084,2026-05-11 08:57,Las Condes,Google Reviews,Espresso,4,Me pareció carísimo. $5200 por un Espresso pequeño.
+RC-0128,2026-04-08 19:18,Santiago Centro,Google Reviews,Cheesecake,2,"Pedí Cheesecake sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0203,2026-04-28 09:43,Santiago Centro,Instagram,Flat White,2,Cero empatía del personal. Mi hijo botó su Flat White y ni se inmutaron.
+RC-0224,2026-05-14 14:26,Santiago Centro,Instagram,Latte,1,Había restos de comida en el piso. Se nota que no barren.
+RC-0288,2026-04-17 13:41,Santiago Centro,Instagram,Brownie,2,Compré un Brownie y estaba duro como piedra. Claramente del día anterior.
+RC-0211,2026-05-15 08:52,Ñuñoa,En tienda,Cappuccino,1,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0097,2026-04-05 21:05,Santiago Centro,Google Reviews,Cheesecake,1,"El Cheesecake se veía viejo, reseco. Claramente no era fresco."
+RC-0192,2026-05-02 15:41,Las Condes,Instagram,Sandwich de pollo,3,Me pareció carísimo. $5900 por un Sandwich de pollo pequeño.
+RC-0281,2026-04-06 08:34,Ñuñoa,Instagram,Jugo de naranja,2,Llegué apurado y esperé 13 min. Solo pedí un Jugo de naranja. No vuelvo.
+RC-0004,2026-05-05 08:59,Santiago Centro,Instagram,Muffin de arándanos,2,"Pedí Muffin de arándanos sin azúcar y vino con azúcar. Soy diabético, esto es grave."
+RC-0119,2026-04-20 17:44,Ñuñoa,Google Reviews,Flat White,3,"El Flat White tenía un sabor raro, como si la leche estuviera cortada."
+RC-0306,2026-04-24 07:57,Las Condes,En tienda,Espresso,2,La cajera estaba en el teléfono mientras me atendía. Cero profesionalismo.
+RC-0150,2026-04-24 15:35,Las Condes,Google Reviews,Brownie,3,El Brownie no tenía sabor a nada. Muy aguado.
+RC-0221,2026-05-14 18:51,Las Condes,WhatsApp,Croissant,1,Nadie me saludó al entrar. Me sentí invisible.
+RC-0374,2026-04-14 15:25,Providencia,En tienda,Sandwich de pollo,1,Olvidaron mi Sandwich de pollo en el pedido. Solo recibí la mitad.
+RC-0154,2026-04-24 15:18,Las Condes,WhatsApp,Brownie,2,Soy cliente frecuente pero 20 minutos de espera es mucho. Revisen la dotación.
+RC-0245,2026-05-05 12:25,Las Condes,En tienda,Flat White,1,Los precios subieron de nuevo. El Flat White costaba $4125 y ahora $5500.
+RC-0252,2026-04-21 08:35,Ñuñoa,Google Reviews,Flat White,4,Soy cliente frecuente pero 35 minutos de espera es mucho. Revisen la dotación.
+RC-0353,2026-04-15 18:47,Las Condes,Google Reviews,Cappuccino,2,Starbucks cobra lo mismo y al menos es consistente. Acá $5200 por un Cappuccino mediocre.
+RC-0005,2026-04-06 20:14,Ñuñoa,WhatsApp,Croissant,2,Pedí mi Croissant para llevar y me lo sirvieron en taza. No escuchan.
+RC-0396,2026-04-18 12:41,Ñuñoa,En tienda,Sandwich de pollo,4,Fui en la mañana y la espera fue de 30 minutos. Perdí el metro.
+RC-0241,2026-04-26 11:41,Las Condes,En tienda,Jugo de naranja,3,La fila era interminable. 24 minutos para un simple Jugo de naranja.
+RC-0147,2026-05-07 07:52,Ñuñoa,Google Reviews,Flat White,2,Olvidaron mi Flat White en el pedido. Solo recibí la mitad.
+RC-0177,2026-05-06 14:43,Providencia,En tienda,Flat White,2,Me dieron el pedido de otra persona. Tuve que esperar de nuevo.
+RC-0070,2026-05-11 14:48,Santiago Centro,Google Reviews,Muffin de arándanos,1,Llegué apurado y esperé 21 min. Solo pedí un Muffin de arándanos. No vuelvo.
+RC-0268,2026-05-08 07:45,Ñuñoa,En tienda,Cappuccino,1,Cero empatía del personal. Mi hijo botó su Cappuccino y ni se inmutaron.
+RC-0001,2026-04-02 18:17,Providencia,Google Reviews,Cheesecake,1,"El Cheesecake estaba tibio, ni frío ni caliente. Decepcionante."
+RC-0006,2026-05-09 17:10,Providencia,Google Reviews,Chai Latte,3,Actitud pésima. Como si te hicieran un favor vendiéndote un Chai Latte.
+RC-0156,2026-04-10 16:57,Santiago Centro,Instagram,Chai Latte,3,Pedí un Chai Latte y estaba quemado. No es primera vez.
+RC-0080,2026-05-02 21:37,Las Condes,Instagram,Brownie,1,"El Brownie se veía viejo, reseco. Claramente no era fresco."
+RC-0134,2026-05-12 12:17,Providencia,Instagram,Sandwich de pollo,3,Pedí un Sandwich de pollo para llevar y esperé 26 minutos. Más rápido lo hacía yo.
+RC-0212,2026-04-25 08:28,Santiago Centro,Instagram,Brownie,4,Subieron los precios sin mejorar nada. $5500 por un Brownie simple.
+RC-0188,2026-05-01 10:55,Las Condes,Instagram,Americano,4,Muy caro para lo que ofrecen. $3900 por un Americano es un robo.
+RC-0158,2026-04-17 17:50,Santiago Centro,WhatsApp,Sandwich de pollo,3,No hay opción económica. El Sandwich de pollo más barato sale $5900.
+RC-0227,2026-04-06 14:55,Ñuñoa,En tienda,Americano,2,No hay opción económica. El Americano más barato sale $5200.
+RC-0046,2026-04-06 17:27,Providencia,Instagram,Flat White,2,Esperé 24 minutos por un Flat White. Inaceptable para un café.
+RC-0117,2026-05-04 15:39,Santiago Centro,Instagram,Brownie,1,"El Brownie estaba demasiado dulce, imposible de tomar."
+RC-0277,2026-04-22 09:56,Providencia,WhatsApp,Muffin de arándanos,3,Le pedí al mesero que limpiara la mesa y me dijo 'ya voy' y nunca fue.
+RC-0247,2026-05-04 15:50,Ñuñoa,Google Reviews,Cappuccino,2,Vi una mosca cerca de las vitrinas de comida. Inaceptable.
+RC-0178,2026-05-05 07:59,Providencia,En tienda,Espresso,3,Me pareció carísimo. $5500 por un Espresso pequeño.
+RC-0159,2026-04-10 20:43,Santiago Centro,Instagram,Espresso,2,El Espresso no tenía sabor a nada. Muy aguado.
+RC-0274,2026-04-23 12:10,Las Condes,En tienda,Jugo de naranja,1,Starbucks cobra lo mismo y al menos es consistente. Acá $4900 por un Jugo de naranja mediocre.
+RC-0398,2026-05-06 07:01,Santiago Centro,Instagram,Latte,1,Las mesas estaban pegajosas. Tuve que limpiar yo mismo con servilletas.
+RC-0328,2026-05-02 07:33,Las Condes,WhatsApp,Cookie,3,Subieron los precios sin mejorar nada. $5900 por un Cookie simple.
+RC-0269,2026-04-06 07:14,Providencia,Google Reviews,Espresso,1,Las sillas tenían migas. Nadie limpia entre clientes.
+RC-0223,2026-04-21 20:28,Las Condes,En tienda,Jugo de naranja,3,Muy caro para lo que ofrecen. $4500 por un Jugo de naranja es un robo.
